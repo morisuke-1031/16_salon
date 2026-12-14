@@ -4,7 +4,7 @@
     "dataset": "tokyo_salon",
     "timezone": "Asia/Tokyo",
     "created_at": "2026-02-11T16:19:09+09:00",
-    "updated_at": "2026-12-13T19:35:45+09:00"
+    "updated_at": "2026-12-14T23:40:34+09:00"
   },
   "places": {
     "ChIJxxxxxxxxxxxxxxxxxxxx": {
@@ -117243,8 +117243,28 @@
       "category": "salon",
       "first_seen_run": "2026-12-01_tokyo_23ku_salon",
       "last_seen_run": "2026-12-13_tokyo_23ku_salon",
-      "details_min": null,
-      "details_fetched_at": null
+      "details_min": {
+        "place_id": "ChIJAQAbx2CSGGAR1hSe8iEjj1A",
+        "name": "ムー美容室",
+        "formatted_address": "〒114-0002 東京都北区王子５丁目８−４",
+        "phone": "03-6908-4114",
+        "website": null,
+        "google_maps_uri": "https://maps.google.com/?cid=5804897073415197910&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "rating": 4.7,
+        "user_rating_count": 3,
+        "business_status": "OPERATIONAL",
+        "primary_type": "hair_salon",
+        "types": [
+          "hair_salon",
+          "hair_care",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ]
+      },
+      "details_fetched_at": "2026-12-14T23:40:33+09:00",
+      "details_error": null,
+      "details_error_at": null
     },
     "ChIJ7UlO-PmHGGAR5oRFM8qWM7s": {
       "place_id": "ChIJ7UlO-PmHGGAR5oRFM8qWM7s",
@@ -117254,8 +117274,28 @@
       "category": "salon",
       "first_seen_run": "2026-12-04_tokyo_23ku_salon",
       "last_seen_run": "2026-12-13_tokyo_23ku_salon",
-      "details_min": null,
-      "details_fetched_at": null
+      "details_min": {
+        "place_id": "ChIJ7UlO-PmHGGAR5oRFM8qWM7s",
+        "name": "Ｊｏｙａ",
+        "formatted_address": "日本、〒134-0083 東京都江戸川区中葛西７丁目３",
+        "phone": null,
+        "website": null,
+        "google_maps_uri": "https://maps.google.com/?cid=13489291104092521702&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "rating": 5,
+        "user_rating_count": 1,
+        "business_status": "OPERATIONAL",
+        "primary_type": "hair_salon",
+        "types": [
+          "hair_salon",
+          "hair_care",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ]
+      },
+      "details_fetched_at": "2026-12-14T23:40:33+09:00",
+      "details_error": null,
+      "details_error_at": null
     },
     "ChIJ89_Ttz2PGGARBp06UXpDjwA": {
       "place_id": "ChIJ89_Ttz2PGGARBp06UXpDjwA",
@@ -117265,8 +117305,28 @@
       "category": "salon",
       "first_seen_run": "2026-12-04_tokyo_23ku_salon",
       "last_seen_run": "2026-12-13_tokyo_23ku_salon",
-      "details_min": null,
-      "details_fetched_at": null
+      "details_min": {
+        "place_id": "ChIJ89_Ttz2PGGARBp06UXpDjwA",
+        "name": "Sasaki",
+        "formatted_address": "〒131-0041 東京都墨田区八広６丁目１９−１５",
+        "phone": null,
+        "website": null,
+        "google_maps_uri": "https://maps.google.com/?cid=40325114297490694&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "rating": null,
+        "user_rating_count": null,
+        "business_status": "OPERATIONAL",
+        "primary_type": "hair_salon",
+        "types": [
+          "hair_salon",
+          "hair_care",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ]
+      },
+      "details_fetched_at": "2026-12-14T23:40:33+09:00",
+      "details_error": null,
+      "details_error_at": null
     },
     "ChIJ6am0uobrGGARDZqzCAEhZI4": {
       "place_id": "ChIJ6am0uobrGGARDZqzCAEhZI4",
@@ -117276,8 +117336,28 @@
       "category": "salon",
       "first_seen_run": "2026-12-04_tokyo_23ku_salon",
       "last_seen_run": "2026-12-13_tokyo_23ku_salon",
-      "details_min": null,
-      "details_fetched_at": null
+      "details_min": {
+        "place_id": "ChIJ6am0uobrGGARDZqzCAEhZI4",
+        "name": "クイーン",
+        "formatted_address": "日本、〒175-0082 東京都板橋区高島平５丁目７",
+        "phone": null,
+        "website": null,
+        "google_maps_uri": "https://maps.google.com/?cid=10260362139381504525&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "rating": null,
+        "user_rating_count": null,
+        "business_status": "OPERATIONAL",
+        "primary_type": "hair_salon",
+        "types": [
+          "hair_salon",
+          "hair_care",
+          "service",
+          "point_of_interest",
+          "establishment"
+        ]
+      },
+      "details_fetched_at": "2026-12-14T23:40:34+09:00",
+      "details_error": null,
+      "details_error_at": null
     },
     "ChIJUw449quaGGAR6nX2Ll19834": {
       "place_id": "ChIJUw449quaGGAR6nX2Ll19834",
@@ -117287,8 +117367,28 @@
       "category": "salon",
       "first_seen_run": "2026-12-04_tokyo_23ku_salon",
       "last_seen_run": "2026-12-13_tokyo_23ku_salon",
-      "details_min": null,
-      "details_fetched_at": null
+      "details_min": {
+        "place_id": "ChIJUw449quaGGAR6nX2Ll19834",
+        "name": "B:B TOYO",
+        "formatted_address": "〒341-0044 埼玉県三郷市戸ヶ崎２１３３−４",
+        "phone": null,
+        "website": null,
+        "google_maps_uri": "https://maps.google.com/?cid=9147793107292943850&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "rating": null,
+        "user_rating_count": null,
+        "business_status": "OPERATIONAL",
+        "primary_type": "hair_salon",
+        "types": [
+          "hair_salon",
+          "hair_care",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ]
+      },
+      "details_fetched_at": "2026-12-14T23:40:34+09:00",
+      "details_error": null,
+      "details_error_at": null
     },
     "ChIJAQC8sM3pGGARBY4M_KygIdY": {
       "place_id": "ChIJAQC8sM3pGGARBY4M_KygIdY",
@@ -117298,8 +117398,28 @@
       "category": "salon",
       "first_seen_run": "2026-12-13_tokyo_23ku_salon",
       "last_seen_run": "2026-12-13_tokyo_23ku_salon",
-      "details_min": null,
-      "details_fetched_at": null
+      "details_min": {
+        "place_id": "ChIJAQC8sM3pGGARBY4M_KygIdY",
+        "name": "Ari-",
+        "formatted_address": "〒352-0001 埼玉県新座市東北２丁目１３−２６ メゾン志木 1階",
+        "phone": "048-485-9499",
+        "website": "http://ari-hair.com/",
+        "google_maps_uri": "https://maps.google.com/?cid=15429790463171530245&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "rating": 3.7,
+        "user_rating_count": 3,
+        "business_status": "OPERATIONAL",
+        "primary_type": "hair_salon",
+        "types": [
+          "hair_salon",
+          "hair_care",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ]
+      },
+      "details_fetched_at": "2026-12-14T23:40:34+09:00",
+      "details_error": null,
+      "details_error_at": null
     }
   },
   "runs": [
